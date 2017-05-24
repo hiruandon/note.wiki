@@ -1,9 +1,9 @@
-`2017-05-24 04:56:50.272 +0900: Embulk v0.8.18
+> 2017-05-24 04:56:50.272 +0900: Embulk v0.8.18
 2017-05-24 04:56:53.094 +0900 [INFO] (0001:transaction): Loaded plugin embulk-input-mysql (0.8.2)
 2017-05-24 04:56:58.332 +0900 [INFO] (0001:transaction): Loaded plugin embulk-output-bigquery (0.4.3)
+2017-05-24 04:56:59.044 +0900 [INFO] (0001:transaction): embulk-output-bigquery: Create dataset... foo:hoge_prod
 2017-05-24 04:56:58.455 +0900 [INFO] (0001:transaction): Fetch size is 10000. Using server-side prepared statement.
 2017-05-24 04:56:58.994 +0900 [INFO] (0001:transaction): Using local thread executor with max_threads=8 / output tasks 4 = input tasks 1 * 4
-2017-05-24 04:56:59.044 +0900 [INFO] (0001:transaction): embulk-output-bigquery: Create dataset... foo:hoge_prod
 2017-05-24 04:57:00.351 +0900 [INFO] (0001:transaction): embulk-output-bigquery: Create table... foo:hoge_prod.LOAD_TEMP_35b2bb27_53a4_4f92_b8d6_71cb0d49c535_user_limited_present
 2017-05-24 04:57:01.527 +0900 [INFO] (0001:transaction): embulk-output-bigquery: Create table... foo:hoge_prod.user_limited_present
 2017-05-24 04:57:02.401 +0900 [INFO] (0001:transaction): {done:  0 / 1, running: 0}
@@ -86,4 +86,3 @@ Sending e-mails to: xxxx@xxxx
 Warning: you have no plugins providing access control for builds, so falling back to legacy behavior of permitting any downstream builds to be triggered
 Triggering a new build of hoge_prod-user_level_search_target
 Finished: FAILURE
-`
